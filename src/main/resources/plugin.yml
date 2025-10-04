@@ -1,0 +1,10 @@
+name: Factory
+version: '0.0.1'
+main: com.cookies250.factory.Factory
+api-version: '1.21.8'
+authors: [cookies250]
+commands:
+  spawnconveyoritem:
+    description: Spawns an item display
+    usage: /<command>
+    permission: factory.admin
